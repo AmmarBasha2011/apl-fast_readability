@@ -1,20 +1,20 @@
 {
-  "name": "fast_readability",
-  "package": "fast-readability",
-  "version": "1.0.0",
-  "title": "مكتبة fast_readability — مكتبة fast_readability للغة APL للغة APL",
-  "description": "مكتبة fast_readability للغة APL. كلمات عربية للغة APL تلف حزمة fast_readability.",
-  "entry": "fast_readability_funcs.py",
-  "license": "PSF-2.0",
-  "python": ">=3.9",
-  "requires": [
-    "fast-readability"
-  ],
-  "libraries": [],
-  "keywords": [
-    "apl",
-    "arabic",
-    "fast_readability"
-  ],
-  "homepage": "https://github.com/AmmarBasha2011/apl-fast_readability"
+ "name": "fast_readability",
+ "package": "fast-readability",
+ "version": "1.0.0",
+ "title": "مكتبة fast_readability للغة APL",
+ "description": "مكتبة fast_readability للغة APL. كلمات عربية للغة APL تلف حزمة fast_readability.",
+ "entry": "fast_readability_funcs.py",
+ "license": "PSF-2.0",
+ "python": ">=3.9",
+ "requires": [
+  "fast-readability"
+ ],
+ "libraries": [],
+ "keywords": [
+  "apl",
+  "arabic",
+  "fast_readability"
+ ],
+ "homepage": "https://github.com/AmmarBasha2011/apl-fast_readability"
 }
